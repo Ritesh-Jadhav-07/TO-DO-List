@@ -1,0 +1,79 @@
+body, html{
+    padding: 0;
+    margin: 0;
+    background-color: #736d6d;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.container{
+    background-color: #3e3b3b;
+    border-radius: 12px;
+    width: 300px;
+    height: auto;
+
+}
+
+.input-container{
+    display: flex;
+    justify-content: space-around;
+}
+
+input{
+    padding: 15px;
+    background-color: #807777;
+    border: none;
+    color: rgb(255, 255, 255);
+    font-weight: bolder;
+    border-radius: 7px;
+    
+}
+
+::placeholder{
+    color: #282424;
+}
+
+h1{
+    text-align: center;
+}
+
+ul{
+    /* display: flex;
+    justify-content: space-evenly; */
+    padding: 0;
+    list-style-type: none;
+}
+
+li{
+    margin: 10px;
+    padding: 10px;
+    background-color: #807777;
+    border: none;
+    color: rgb(255, 255, 255);
+    font-weight: bolder;
+    width: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 7px;
+}
+
+button{
+    border-radius: 7px;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    background-color: #ef0909;
+    color: aliceblue;
+}
+
+#add-task-btn{
+    background-color: #456ae3;
+    color: aliceblue;
+}
+
+
+
